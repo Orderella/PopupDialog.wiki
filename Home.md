@@ -4,3 +4,8 @@ Popup Dialog is a simple, customizable alert view with a syntax similar to  UIAl
 
 ![PopupDialog example one](http://www.mwfire.de/orderella/github/PopupDialog01.gif "PopupDialog example one")
 ![PopupDialog example two](http://www.mwfire.de/orderella/github/PopupDialog02.gif "PopupDialog example two")
+
+* [Home](https://github.com/Orderella/PopupDialog/wiki)
+* [Usage](https://github.com/Orderella/PopupDialog/wiki/Usage)
+* [Examples](https://github.com/Orderella/PopupDialog/wiki/Examples)
+* [Appearance](https://github.com/Orderella/PopupDialog/wiki/Appearance)
