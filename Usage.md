@@ -1,5 +1,5 @@
 PopupDialog is a subclass of UIViewController and as such can be presented modally on any view controller.
-It comes with two initializers, a generic one that allows you to pass in a custom view controller and a "convenience" initializer. The convenience initializer creates a standard dialog that can contain an image, text and a message.
+It comes with two initializers, a generic one that allows you to pass in a custom view controller and a "convenience" initializer. The convenience initializer creates a standard dialog that can contain an image, title and a message.
 
 # Initializers
 
